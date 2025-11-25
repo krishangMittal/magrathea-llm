@@ -1,0 +1,3 @@
+[submodule "magrathea"]
+	path = magrathea
+	url = https://github.com/Huang-CL/Magrathea.git
